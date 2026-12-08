@@ -1,3 +1,3 @@
 # Embedded studio
 
-Evaluate CEF/CefSharp for the WPF surface and WebView2 as an alternative. Check runtime distribution requirements before selecting either. Limit embedded navigation to the configured local studio. Keep the native command boundary outside the document. An untrusted page or generated instruction must never gain general access to the shell.
+Evaluate WebView2 first for the WPF surface in [MCN-001A](../future-missions/MCN-001A.md). Retain CEF/CefSharp as an alternative if measured compatibility or distribution requirements justify a switch. Limit embedded navigation to the configured local surface. The [minimal host](MINIMAL-NATIVE-HOST.md) displays a read-only studio preview so queue submission and native commands stay under the permission controller.

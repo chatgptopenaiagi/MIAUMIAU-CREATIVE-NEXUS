@@ -2,7 +2,7 @@
 
 | Component | Responsibility and boundary |
 |---|---|
-| Windows desktop | C#/.NET and WPF host a project dashboard, gallery and an embedded CEF/CefSharp Chromium surface. WebView2 is an alternative to evaluate. The planned executable is `MiauMiau-Creative-Nexus.exe`. |
+| Windows desktop | C#/.NET and WPF host the project dashboard. [MCN-001A](future-missions/MCN-001A.md) evaluates WebView2 first for the embedded studio. CEF/CefSharp remains an alternative. The planned executable is `MiauMiau-Creative-Nexus.exe`. |
 | Creative runtime | A ComfyUI adapter discovers nodes and models, validates a graph, submits an approved job and follows progress. A controlled browser action is a secondary interface. |
 | Intelligence | Local Qwen via llama.cpp proposes actions. Codex handles engineering. Claude Code, Gemini CLI and GitHub Copilot CLI are optional reviewers with independent authorization. |
 | Instruments | The desktop, native CLI and MCP share typed commands, validation, timeouts and a permission controller. PowerShell receives registered operations with validated arguments. |
