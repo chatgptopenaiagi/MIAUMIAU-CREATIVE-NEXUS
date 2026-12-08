@@ -4,6 +4,10 @@ The reference workstation shares a GPU between a large Qwen model and heavy Comf
 
 ## Admission and release
 
+On the reference workstation with a 6 GB RTX 3050, the operator sees four states. **IDLE** means clearance is verified. **REASONING** means large Qwen owns the heavy slot. **RENDERING** means heavy ComfyUI work owns it. **RESOURCE TRANSITION** covers reservation, draining, startup reconciliation and uncertain ownership. The internal states below explain why a transition is pending. The controller refuses an instrument requiring the opposite owner throughout the handoff.
+
+For **REASONING → RESOURCE TRANSITION → RENDERING**, persist the project-approved workflow draft, seed, model identity and resume reference. Confirm the checkpoint is readable, release the Qwen allocation, then verify release against worker acknowledgement and fresh memory telemetry. Record the transition and reserve the slot before dispatching the approved render. For the reverse handoff, persist the render result or interruption state and its artifact reference, verify renderer release and only then admit Qwen with the saved context. If checkpointing, journal commit or release verification fails, keep admission closed and retain the prior recovery reference. A handoff does not authorize either job.
+
 | Current state | Event and required evidence | Next state and decision |
 |---|---|---|
 | Unknown | Startup or restart. Reconcile live process ownership, model residency, render activity and any prior lease. | Idle only on confirmed clearance. A recognized external owner blocks admission. Missing or contradictory evidence keeps the gate closed. |

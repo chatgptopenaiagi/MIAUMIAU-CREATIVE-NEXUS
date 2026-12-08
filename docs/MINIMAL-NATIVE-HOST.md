@@ -14,7 +14,9 @@
 | `src/Nexus.Storage/` | Project-local SQLite receipts, file journal, transactions and restart reconciliation. |
 | `tests/Nexus.Acceptance/` | Disposable project fixtures, fake clocks, simulated workers and failure injection. Record workstation checks separately. |
 
-The WPF shell owns authority. The browser proposes an intent or displays a result. For 001A, prefer a WebView2 preview built from typed, read-only data supplied by the ComfyUI adapter. An interactive upstream page with an independent queue button could bypass admission. Keep that page outside the executable's action path until every submission can be mediated. A loopback origin alone does not establish that property.
+The first host should display the existing ComfyUI page in WebView2 while the native controller retains authority over actions. Verify the page can load its assets and display a workflow while queue, upload and mutation requests remain blocked at the service boundary for that view. Exercise HTTP and WebSocket paths. If isolation is unavailable, show the typed read-only preview and record real-page acceptance as blocked. Rendering a preview alone cannot pass that gate.
+
+Use the native ComfyUI HTTP/WebSocket adapter for any future authorized workflow submission and monitoring. Consider a CefSharp JavaScript proposal channel only for a documented GUI-only need. The [browser assessment](CHROMIUM.md) describes the deployment trade-off, asynchronous binding and request handlers.
 
 On startup, discover the configured endpoint and compatible local runtimes. If ComfyUI or WebView2 is unavailable, show the missing capability and keep native project inspection available. Attaching gives the host no ownership of an existing service. On close, cancel host-owned work, persist its terminal state and leave the attached service under its original owner.
 
