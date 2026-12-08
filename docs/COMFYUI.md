@@ -1,5 +1,7 @@
 # ComfyUI Studio
 
+Two designs support a workflow from proposal to verification. The [node catalog](WORKFLOW-NODE-CATALOG.md) describes how to validate V1 and V3 inputs, including MultiType sockets. The [event evidence guide](WORKFLOW-EVENT-EVIDENCE.md) explains how to correlate an authorized take with progress, terminal observations and an independently verified output.
+
 The native HTTP/WebSocket adapter is the primary creative control path. An embedded ComfyUI page can make API calls independently of its native JavaScript bridge. Give the page a restricted presentation surface. Only the [kernel's execution broker](NEXUS-SECURITY-KERNEL.md) issues authorized upstream operations. Check the installed route and extension inventory before enabling any adapter. [Official ComfyUI server routes](https://docs.comfy.org/development/comfyui-server/comms_routes)
 
 | Upstream operation | Proposed broker policy |

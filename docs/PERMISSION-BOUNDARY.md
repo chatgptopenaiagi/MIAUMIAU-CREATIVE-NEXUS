@@ -1,5 +1,7 @@
 # Permission boundary
 
+A matching node schema establishes structural compatibility. A WebSocket event can report progress. Neither is an execution grant. Only an authorized broker operation may change project or engine state. [Node schema checks](WORKFLOW-NODE-CATALOG.md) · [Event evidence](WORKFLOW-EVENT-EVIDENCE.md)
+
 The [Nexus Security Kernel](NEXUS-SECURITY-KERNEL.md) mediates **every caller** through the registry, permission controller, resource state machine and execution broker. An intent may originate in WPF, the live ComfyUI page or a future AI, CLI or MCP client. Only the controller may issue an execution grant. A loopback connection identifies a destination and confers no authority. Previous projects' authorizations confer no rights in Creative Nexus.
 
 | Request | Proposed decision |

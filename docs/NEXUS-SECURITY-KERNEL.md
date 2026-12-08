@@ -19,6 +19,8 @@ An existing ComfyUI server may also accept independent clients or run custom nod
 
 ## Evidence required before enabling execution
 
+Keep three independent records: the catalog snapshot used to validate the graph, the authorization and resource decision that permitted dispatch, and the observations and artifact check that establish the outcome. A matching schema or a reported success cannot fill a missing record. [Catalog validation](WORKFLOW-NODE-CATALOG.md) · [Event correlation](WORKFLOW-EVENT-EVIDENCE.md)
+
 | Controlled test | Required observation |
 |---|---|
 | Browser script requests a render, upload, cancellation or queue change, including after navigation | An upstream observer independent of the UI sees zero mutations before approval. An approved, supported proposal produces one matching dispatch and receipt. |

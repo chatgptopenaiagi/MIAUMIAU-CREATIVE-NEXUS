@@ -6,6 +6,8 @@ Evaluate CEF/CefSharp only against a recorded requirement, such as a rendering i
 
 ## What a CefSharp adapter could do
 
+For browser-side diagnostics, both host candidates can use the Chrome DevTools Protocol to observe selected HTTP and WebSocket lifecycle events. A page-level socket wrapper can miss activity even if installed early. Keep frame observation optional and authorization at the broker. [Event selection, coverage and redaction](WORKFLOW-EVENT-EVIDENCE.md)
+
 Treat the actual ComfyUI page as an active network client under either browser engine. Apply origin and navigation restrictions to the presentation surface. Backend mutations additionally require the [Nexus Security Kernel](NEXUS-SECURITY-KERNEL.md) and its broker. A hidden Queue button or disabled JavaScript binding cannot provide that guarantee.
 
 | Mechanism | Proposed use and limit |
