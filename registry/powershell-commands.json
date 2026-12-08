@@ -1,0 +1,62 @@
+[
+  {
+    "id": "hardware",
+    "candidate": "Get-CimInstance",
+    "parameters": "class from an approved list",
+    "expect": "hardware metadata",
+    "status": "proposed",
+    "authorization": "read-only scope",
+    "timeoutSeconds": 10,
+    "onFailure": "record diagnostic"
+  },
+  {
+    "id": "digest",
+    "candidate": "Get-FileHash",
+    "parameters": "project-relative file",
+    "expect": "SHA-256",
+    "status": "proposed",
+    "authorization": "read-only scope",
+    "timeoutSeconds": 10,
+    "onFailure": "record diagnostic"
+  },
+  {
+    "id": "process",
+    "candidate": "Get-Process",
+    "parameters": "approved process name",
+    "expect": "process status",
+    "status": "proposed",
+    "authorization": "read-only scope",
+    "timeoutSeconds": 10,
+    "onFailure": "record diagnostic"
+  },
+  {
+    "id": "organize",
+    "candidate": "Move-Item",
+    "parameters": "project source and destination",
+    "expect": "verified destination digest",
+    "status": "proposed",
+    "authorization": "per action",
+    "timeoutSeconds": 60,
+    "onFailure": "preserve original and inspect journal"
+  },
+  {
+    "id": "copy",
+    "candidate": "Copy-Item",
+    "parameters": "project source and destination",
+    "expect": "verified copy",
+    "status": "proposed",
+    "authorization": "per action",
+    "timeoutSeconds": 60,
+    "onFailure": "preserve original and inspect journal"
+  },
+  {
+    "id": "download",
+    "candidate": "Invoke-WebRequest",
+    "parameters": "approved origin and expected digest",
+    "expect": "verified local candidate",
+    "status": "proposed",
+    "authorization": "per action",
+    "timeoutSeconds": 60,
+    "onFailure": "preserve original and inspect journal"
+  }
+]

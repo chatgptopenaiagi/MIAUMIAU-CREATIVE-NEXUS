@@ -1,0 +1,62 @@
+{
+  "scope": "Public design abstractions from supplied historical accounts",
+  "permissionsInherited": false,
+  "capabilities": [
+    {
+      "id": "scoped-approval",
+      "historicalPattern": "Per-request destination and cost review, with cancellation returning to local work.",
+      "creativeProposal": "Bind one approval to an exact graph, input identity, destination and operation.",
+      "creativeStatus": "simulated",
+      "acceptanceExample": "Changing controls clears the pending approval."
+    },
+    {
+      "id": "bounded-instruments",
+      "historicalPattern": "Typed local instruments were invoked independently of a model reply.",
+      "creativeProposal": "Expose named creative operations with validated fields over a common GUI, CLI and MCP boundary.",
+      "creativeStatus": "proposed",
+      "acceptanceExample": "Reject an unknown operation before transport."
+    },
+    {
+      "id": "independent-check",
+      "historicalPattern": "An independent calculation rejected a plausible model answer.",
+      "creativeProposal": "Allow a model to propose a take. Require separate checks for dimensions, duration, seed and digest.",
+      "creativeStatus": "proposed",
+      "acceptanceExample": "Introduce one mismatched dimension and retain the discrepancy."
+    },
+    {
+      "id": "immutable-receipts",
+      "historicalPattern": "Frozen evidence could be replayed and compared using a receipt hash.",
+      "creativeProposal": "Bind inputs, graph, model identity and outputs to a take. Append revisions.",
+      "creativeStatus": "simulated",
+      "acceptanceExample": "Show separate in-memory receipts for a deferred and completed trial. Durable hashes are future work."
+    },
+    {
+      "id": "local-fallback",
+      "historicalPattern": "Local verification remained usable when an external source was unavailable or throttled.",
+      "creativeProposal": "Keep a project open and inspectable when an optional agent or render engine is unavailable.",
+      "creativeStatus": "simulated",
+      "acceptanceExample": "All demo paths work with fixture data only."
+    },
+    {
+      "id": "resource-selection",
+      "historicalPattern": "A fixed accelerator calculation was checked against a CPU reference, with a CPU fallback exercise.",
+      "creativeProposal": "Use measured free memory to decide whether to release a planner or defer a render.",
+      "creativeStatus": "simulated",
+      "acceptanceExample": "In the low-budget scenario the trial defers before a virtual take."
+    },
+    {
+      "id": "diagnostic-history",
+      "historicalPattern": "Observed discrepancies and missing evidence were recorded separately from successful checks.",
+      "creativeProposal": "Separate symptom, hypothesis, proposed repair, approval and post-check.",
+      "creativeStatus": "proposed",
+      "acceptanceExample": "A failed repair should retain the original input and evidence."
+    },
+    {
+      "id": "reversible-operations",
+      "historicalPattern": "Bounded, auditable operations and local receipts supported traceability.",
+      "creativeProposal": "Record project-local moves with collision checks and a reversible journal.",
+      "creativeStatus": "simulated",
+      "acceptanceExample": "A virtual move, undo and redo restore the expected file lists."
+    }
+  ]
+}

@@ -1,0 +1,11 @@
+bin/
+obj/
+__pycache__/
+node_modules/
+.env*
+*.gguf
+*.safetensors
+*.db
+*.sqlite*
+*.log
+*.user

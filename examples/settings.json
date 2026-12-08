@@ -1,0 +1,8 @@
+{
+  "mode": "SIMULATED",
+  "network": false,
+  "storage": "memory",
+  "parallelLargeModels": 1,
+  "externalAgentExecution": false,
+  "operatorApprovesEachRun": true
+}

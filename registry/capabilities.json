@@ -1,0 +1,42 @@
+[
+  {
+    "name": "ComfyUI Studio",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Qwen model manager",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "PowerShell Lab",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Virtual files",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Resource monitor",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Diagnostics",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Workflow receipts",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  },
+  {
+    "name": "Agent selector",
+    "demo": "SIMULATED",
+    "native": "proposed"
+  }
+]

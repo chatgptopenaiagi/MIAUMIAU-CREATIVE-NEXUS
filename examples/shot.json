@@ -1,0 +1,15 @@
+{
+  "mode": "SIMULATED",
+  "project": "Tideline",
+  "input": "harbor-still.png",
+  "shot": "Harbor dolly",
+  "seconds": 5,
+  "seed": 42,
+  "keep": "original colors",
+  "stages": [
+    "plan",
+    "validate",
+    "render",
+    "record"
+  ]
+}

@@ -14,3 +14,5 @@ MCN-000 preserves a design for a Windows workstation where an artist can describ
 All demonstration results are labeled **SIMULATED**. Refreshing the page clears the session. The artwork, agents, file names and resource figures in the demo are fixtures.
 
 [Vision](VISION.md) · [Architecture](ARCHITECTURE.md) · [Instrument definitions](registry/) · [Conceptual source](conceptual-source/) · [Development roadmap](ROADMAP.md) · [Status and historical evidence](STATUS.md) · [Future MCN-001 mission](future-missions/MCN-001.md)
+
+The [engineering inheritance](docs/ENGINEERING-INHERITANCE.md), [historical knowledge](docs/HISTORICAL-KNOWLEDGE.md) and [intelligence architecture](docs/INTELLIGENCE-ARCHITECTURE.md) explain how the design adapts ideas from DragonHydra. Each entry in the [inheritance registry](registry/inherited-capabilities.json) identifies what was observed historically, what Creative Nexus simulates, and what still needs a future test. Prior authorizations do not transfer.

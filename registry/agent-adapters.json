@@ -1,0 +1,32 @@
+[
+  {
+    "name": "Local Qwen",
+    "role": "offline planning",
+    "adapterState": "proposed",
+    "demo": "SIMULATED"
+  },
+  {
+    "name": "OpenAI Codex",
+    "role": "primary engineering",
+    "adapterState": "proposed",
+    "demo": "SIMULATED"
+  },
+  {
+    "name": "Claude Code",
+    "role": "review",
+    "adapterState": "proposed",
+    "demo": "SIMULATED"
+  },
+  {
+    "name": "Gemini CLI",
+    "role": "review",
+    "adapterState": "proposed",
+    "demo": "SIMULATED"
+  },
+  {
+    "name": "GitHub Copilot CLI",
+    "role": "review",
+    "adapterState": "proposed",
+    "demo": "SIMULATED"
+  }
+]

@@ -1,0 +1,200 @@
+[
+  {
+    "name": "comfy_system_status",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_list_models",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {},
+      "required": [],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_validate_workflow",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "workflow": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "workflow"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_run_workflow",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "workflow": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "workflow",
+        "approval"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_get_progress",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "job": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "job"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_inspect_error",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "job": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "job"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_organize_models",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "destination": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "model",
+        "destination",
+        "approval"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_download_model",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "model": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "model",
+        "approval"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_verify_artifact",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "artifact": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "artifact"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_generate_report",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "project": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "project"
+      ],
+      "additionalProperties": false
+    }
+  },
+  {
+    "name": "comfy_undo_operation",
+    "mode": "PROPOSED",
+    "inputSchema": {
+      "type": "object",
+      "properties": {
+        "operation": {
+          "type": "string",
+          "minLength": 1
+        },
+        "approval": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "required": [
+        "operation",
+        "approval"
+      ],
+      "additionalProperties": false
+    }
+  }
+]

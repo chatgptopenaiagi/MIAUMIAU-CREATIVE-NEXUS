@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<title>MiauMiau Creative Nexus · Offline studio</title><link rel="stylesheet" href="style.css"><script src="app.js" defer></script></head>
+<body><header><span class="mark" aria-hidden="true">M</span><strong>MiauMiau Creative Nexus</strong><span class="tag">OFFLINE CONCEPT</span></header>
+<main><div class="title"><div><p class="kicker">PROJECT / TIDELINE</p><h1>Shot workshop</h1></div><p class="mode">SIMULATED · Session memory only</p></div>
+<div class="desk"><section class="panel"><h2>Creative direction</h2>
+<label>Shot<select id="shot"><option>Harbor dolly</option><option>Cloud time-lapse</option><option>Portrait still</option></select></label>
+<label>Planning agent<select id="agent"><option>Local Qwen</option><option>OpenAI Codex</option><option>Claude Code</option><option>Gemini CLI</option><option>GitHub Copilot CLI</option></select></label>
+<label>Qwen model<select id="model"><option>Q4_K_M</option><option>Q5_K_M</option><option>Q6_K</option><option>Q8_0</option></select></label>
+<label>Resource scenario<select id="scenario"><option>Shared GPU</option><option>Memory pressure</option></select></label>
+<button id="preview">Preview plan</button></section>
+<section class="studio"><p class="kicker">COMFYUI STUDIO · SIMULATED</p><h2 id="studioTitle">Harbor dolly</h2>
+<div class="graph" aria-label="Conceptual workflow"><span>Source frame</span><i>→</i><span>Motion graph</span><i>→</i><span>Take</span></div>
+<p id="plan" aria-live="polite"></p><button id="run" disabled>Simulate approved run</button></section>
+<section class="panel"><h2>Resource monitor</h2><p id="memory"></p><meter id="meter" min="0" max="6" value="0" aria-label="Illustrative VRAM available"></meter>
+<h3>Diagnostics</h3><p id="diagnosis" role="status"></p><h3>Model manager</h3><button id="inspectModel">Inspect selected model</button><p id="modelInfo" role="status"></p></section>
+<section class="panel"><h2>Creative files</h2><label>Virtual file<select id="file"></select></label><div class="actions"><button id="copy">Copy</button><button id="cut">Cut</button><button id="paste">Paste to takes</button><button id="undo">Undo</button><button id="redo">Redo</button></div><p id="fileStatus" role="status"></p></section>
+<section class="panel"><h2>PowerShell Lab</h2><p>Preview a registered operation.</p><div class="actions"><button id="hardware">Hardware inventory</button><button id="hash">Inspect file identity</button></div><pre id="terminal" role="status"></pre></section>
+<section class="panel"><h2>Project knowledge</h2><ol id="receipts" aria-live="polite"><li>SIMULATED · No trials recorded</li></ol></section></div></main></body></html>
